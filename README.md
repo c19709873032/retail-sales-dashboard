@@ -6,7 +6,7 @@ Power BI 作品展示
 
 ## 项目介绍
 基于公开零售练习数据，制作销售分析看板，
-从销售表现、时间趋势、客户、退货和地区等角度展示经营情况。
+从销售表现、时间趋势、退货和地区等角度展示经营情况。
 数据覆盖 2024—2025 年，共约 12,000 条订单记录。
 数据来自原 GitHub 项目，未使用真实企业内部数据。
 
@@ -21,7 +21,3 @@ Power BI 作品展示
 ## 工具
 Power BI Desktop、Power Query、DAX
 
-
-## 来源与说明
-参考项目：
-https://github.com/diyadevaraj/retail-sales-powerbi-dashboard
