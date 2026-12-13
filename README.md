@@ -1,7 +1,7 @@
 
 # retail-sales-dashboard
 Power BI 作品展示
-[查看完整报表 PDF](零售销售分析展板.pdf)
+[查看完整报表 PDF](零售销售分析展板pdf.pdf)
 
 
 ## 项目介绍
